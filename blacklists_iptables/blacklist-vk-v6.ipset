@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (VK names, IPv6 only)
 # Auto-generated from blacklist-vk-v6.txt
-# Last updated: 2026-11-28 14:53:01 UTC
+# Last updated: 2026-11-29 14:53:11 UTC
 #
 # Usage:
 #   1. Load the ipset:
