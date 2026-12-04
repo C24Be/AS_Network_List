@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (VK names, IPv4 only)
 # Auto-generated from blacklist-vk-v4.txt
-# Last updated: 2026-12-03 06:00:55 UTC
+# Last updated: 2026-12-04 06:40:52 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -15,7 +15,7 @@
 #      ipset destroy blacklist-vk-v4
 #
 
-create blacklist-vk-v4 hash:net family inet hashsize 1024 maxelem 496
+create blacklist-vk-v4 hash:net family inet hashsize 1024 maxelem 508
 add blacklist-vk-v4 109.120.180.0/22
 add blacklist-vk-v4 109.120.188.0/22
 add blacklist-vk-v4 128.140.168.0/21
@@ -29,6 +29,8 @@ add blacklist-vk-v4 138.16.240.0/20
 add blacklist-vk-v4 138.16.240.0/24
 add blacklist-vk-v4 146.185.208.0/22
 add blacklist-vk-v4 146.185.240.0/22
+add blacklist-vk-v4 154.200.0.0/24
+add blacklist-vk-v4 154.86.123.0/24
 add blacklist-vk-v4 154.90.70.0/24
 add blacklist-vk-v4 154.90.71.0/24
 add blacklist-vk-v4 155.212.192.0/20
@@ -193,6 +195,8 @@ add blacklist-vk-v4 87.239.104.0/21
 add blacklist-vk-v4 87.240.128.0/18
 add blacklist-vk-v4 87.240.128.0/19
 add blacklist-vk-v4 87.240.160.0/19
+add blacklist-vk-v4 87.240.166.0/24
+add blacklist-vk-v4 87.240.167.0/24
 add blacklist-vk-v4 87.242.112.0/22
 add blacklist-vk-v4 89.208.196.0/22
 add blacklist-vk-v4 89.208.208.0/22
@@ -262,5 +266,7 @@ add blacklist-vk-v4 95.213.33.0/24
 add blacklist-vk-v4 95.213.34.0/23
 add blacklist-vk-v4 95.213.36.0/22
 add blacklist-vk-v4 95.213.40.0/21
+add blacklist-vk-v4 95.213.44.0/24
+add blacklist-vk-v4 95.213.45.0/24
 add blacklist-vk-v4 95.213.48.0/20
 add blacklist-vk-v4 95.213.64.0/18
