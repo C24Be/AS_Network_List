@@ -19971,8 +19971,8 @@
         "inetnum": [
             "212.113.124.0/24"
         ],
-        "descr": "Relcom-SPb, ifaces",
-        "netname": "SPBRELCOM3 VF1-MNT",
+        "descr": "",
+        "netname": "FILANCO VF1-MNT",
         "country": "RU",
         "org": ""
     },
@@ -151558,8 +151558,8 @@
         "inetnum": [
             "213.221.19.240/28"
         ],
-        "descr": "115114 Russia Moscow, ZC- 20407721 Derbenevskaya, 7, KL- 6216449 Development Bureau LLC, http://wwww.",
-        "netname": "RU-BeeLine-MSK-DeVeLoPMeNT-BuReau-NET SOVINTEL-MNT",
+        "descr": "420032 Russia Kazan, ZC-22665540 Dimitriva str. 11, KL-7006019",
+        "netname": "RU-BeeLine-KZN-Soyuzkhimpromproject-NET SOVINTEL-MNT",
         "country": "RU",
         "org": ""
     },
@@ -164043,15 +164043,6 @@
         ],
         "descr": "Uralsviazinform - Internet v kredit Ekaterinburg Russia",
         "netname": "IVkredit ROSTELECOM-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "194.84.172.0/24"
-        ],
-        "descr": "(RS0867) Electro-com Don, Rostov",
-        "netname": "ELECTRO-COM-DON-NET ROSPRINT-NCC",
         "country": "RU",
         "org": ""
     },
@@ -207430,24 +207421,6 @@
     },
     {
         "inetnum": [
-            "213.234.4.0/29"
-        ],
-        "descr": "Magnat Trade Enterprise distributor of: Procter&Gamble, Gillette, Mars, Chupa-Chups, UPECO.",
-        "netname": "MAGNATMIH UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "213.234.4.8/29"
-        ],
-        "descr": "Magnat Trade Enterprise distributor of: Procter&Gamble, Gillette, Mars, Chupa-Chups, UPECO.",
-        "netname": "MAGNATKAM UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "82.208.65.8/29"
         ],
         "descr": "Personal network for IA IFRegion",
@@ -210495,15 +210468,6 @@
         "netname": "CLIENT-1275247296 MNT-CREDO-TELECOM",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "213.234.4.32/29"
-        ],
-        "descr": "SG_Trans",
-        "netname": "SG_Trans_Kotovo UNICO-MNT",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -270457,15 +270421,6 @@
     },
     {
         "inetnum": [
-            "213.234.4.24/29"
-        ],
-        "descr": "Greater trading network of supermarkets of economy class",
-        "netname": "MASHHIMTORG UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "87.238.100.168/29"
         ],
         "descr": "Comfinance",
@@ -270524,15 +270479,6 @@
         ],
         "descr": "Russian Central Telegraph, Moscow",
         "netname": "Home-Liubertsy CNT-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "213.234.4.40/29"
-        ],
-        "descr": "Greif network",
-        "netname": "Greif UNICO-MNT",
         "country": "RU",
         "org": ""
     },
@@ -285784,9 +285730,9 @@
             "195.110.6.0/23"
         ],
         "descr": "",
-        "netname": "FARLINE-NET RIPE-NCC-END-MNT MNT-FARLINE IPADDRESS-RU",
+        "netname": "FARLINE-NET lir-ru-farline-1-MNT RIPE-NCC-END-MNT MNT-FARLINE lir-ru-farline-1-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -311986,15 +311932,6 @@
     },
     {
         "inetnum": [
-            "82.200.70.0/23"
-        ],
-        "descr": "Tomsk State University",
-        "netname": "TSUNet ZSTTK-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "195.239.222.192/27"
         ],
         "descr": "117485 Russia, Moscow, CRC-1032729 Profsoyznay. 84/32 str. 14 Trade Finance Bank Ltd, http://www.tfbank.ru",
@@ -323742,15 +323679,6 @@
         ],
         "descr": "129515 Russia Moscow, ZC- 8962564 Kondratyuka, 3, KL- 3972121 PARK HUAMING LLC, http://www.",
         "netname": "RU-SOVINTEL-MSK-PARK-HuaMyNG-NET SOVINTEL-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "213.234.10.24/30"
-        ],
-        "descr": "Kuhni_Mariya_Volgograd",
-        "netname": "KuhniMariya UNICO-MNT",
         "country": "RU",
         "org": ""
     },
@@ -338991,15 +338919,6 @@
     },
     {
         "inetnum": [
-            "212.176.39.0/24"
-        ],
-        "descr": "(RS000867) ELECTRO-COM DON, Rostov-on-Don",
-        "netname": "GKB-SVIAZ-NET ROSPRINT-NCC",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "85.114.22.104/29"
         ],
         "descr": "ITR network Obit Telecommunications St.Petersburg",
@@ -343964,24 +343883,6 @@
         "netname": "CLIENT-1275731310 MNT-CREDO-TELECOM",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "213.234.12.240/28"
-        ],
-        "descr": "Magnat Trade Enterprise",
-        "netname": "MAGNATKAN UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "213.234.13.4/30"
-        ],
-        "descr": "Magnat Trade Enterprise",
-        "netname": "MAGNATKAN2 UNICO-MNT",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -376006,15 +375907,6 @@
         ],
         "descr": "107045 Russia, Moscow, CRC-860762 Obrucheva, 30/1 bld. 1, http://www.vwgf.ru Volkswagen Group Finanz OOO",
         "netname": "RU-SOVINTEL-MSK-Volkswagen-Group-NET SOVINTEL-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "212.45.224.0/22"
-        ],
-        "descr": "Subscribers network",
-        "netname": "NET-TSVRN-CPE-1 MNT-TSVRN",
         "country": "RU",
         "org": ""
     },
@@ -428040,15 +427932,6 @@
     },
     {
         "inetnum": [
-            "212.45.232.0/22"
-        ],
-        "descr": "CPE network",
-        "netname": "NET-TSVRN-CPE-3 MNT-TSVRN",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "93.187.176.0/21"
         ],
         "descr": "",
@@ -439863,7 +439746,7 @@
             "91.205.216.0/22"
         ],
         "descr": "",
-        "netname": "KCT-NET RIPE-NCC-END-MNT KCT-MNT",
+        "netname": "KCT-NET RIPE-NCC-END-MNT KCT-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-KT18-RIPE"
     },
@@ -458164,15 +458047,6 @@
         ],
         "descr": "PosKomHoz",
         "netname": "PosKomHoz UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "212.45.236.0/22"
-        ],
-        "descr": "CPE network",
-        "netname": "NET-TSVRN-CPE-4 MNT-TSVRN",
         "country": "RU",
         "org": ""
     },
@@ -525768,15 +525642,6 @@
     },
     {
         "inetnum": [
-            "213.234.4.20/30"
-        ],
-        "descr": "Kitchens",
-        "netname": "KuhniMariya_IP_Tuzhilina UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "81.211.87.224/28"
         ],
         "descr": "- -",
@@ -551984,9 +551849,9 @@
             "88.135.112.0/20"
         ],
         "descr": "",
-        "netname": "FARLINE-NET RIPE-NCC-END-MNT MNT-FARLINE IPADDRESS-RU",
+        "netname": "FARLINE-NET lir-ru-farline-1-MNT RIPE-NCC-END-MNT MNT-FARLINE lir-ru-farline-1-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -589431,7 +589296,7 @@
             "193.107.112.0/22"
         ],
         "descr": "",
-        "netname": "KCT2-NET RIPE-NCC-END-MNT KCT-MNT",
+        "netname": "KCT2-NET RIPE-NCC-END-MNT KCT-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-KT18-RIPE"
     },
@@ -598718,15 +598583,6 @@
         ],
         "descr": "Stack Ltd.",
         "netname": "HQ0-STACK STACK-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "188.247.36.196/30"
-        ],
-        "descr": "company",
-        "netname": "SG_Trans_Kotovo UNICO-MNT",
         "country": "RU",
         "org": ""
     },
@@ -626137,7 +625993,7 @@
             "195.18.16.0/22"
         ],
         "descr": "",
-        "netname": "KCT-NET RIPE-NCC-END-MNT KCT-MNT",
+        "netname": "KCT-NET RIPE-NCC-END-MNT KCT-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-KT18-RIPE"
     },
@@ -626236,9 +626092,9 @@
             "178.219.160.0/20"
         ],
         "descr": "",
-        "netname": "FARLINE-NET RIPE-NCC-END-MNT MNT-FARLINE IPADDRESS-RU",
+        "netname": "FARLINE-NET lir-ru-farline-1-MNT RIPE-NCC-END-MNT MNT-FARLINE lir-ru-farline-1-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -721459,15 +721315,6 @@
     },
     {
         "inetnum": [
-            "213.234.21.240/30"
-        ],
-        "descr": "shop",
-        "netname": "KuhniMariya_IP_Tuzhilina UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "213.234.21.232/30"
         ],
         "descr": "IP Sarychev",
@@ -723263,15 +723110,6 @@
         "netname": "CLIENT-1271896950 MNT-CREDO-TELECOM",
         "country": "RU",
         "org": "ORG-CA1119-RIPE"
-    },
-    {
-        "inetnum": [
-            "212.45.248.0/21"
-        ],
-        "descr": "CPE network",
-        "netname": "NET-TSVRN-CPE-6 MNT-TSVRN",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -793410,9 +793248,9 @@
             "31.135.96.0/19"
         ],
         "descr": "",
-        "netname": "FARLINE-NET RIPE-NCC-END-MNT MNT-FARLINE IPADDRESS-RU",
+        "netname": "FARLINE-NET lir-ru-farline-1-MNT RIPE-NCC-END-MNT MNT-FARLINE lir-ru-farline-1-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -947469,8 +947307,8 @@
         "inetnum": [
             "185.16.64.0/23"
         ],
-        "descr": "JSC \"ER-Telecom Holding\" Moscow branch Moscow, Russia PPPoE individual customers",
-        "netname": "ERTH-MOSCOW-PPPOE-2-NET RAID-MNT",
+        "descr": "CJSC \"ER-Telecom Holding\"",
+        "netname": "ERTH-TRANZIT-NET RAID-MNT",
         "country": "RU",
         "org": "ORG-RA21-RIPE"
     },
@@ -956120,15 +955958,6 @@
         ],
         "descr": "serebryanysunduchok_40letvlksm",
         "netname": "serebryanysunduchok_40letvlksm UNICO-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "213.234.4.16/30"
-        ],
-        "descr": "adm_Nrog",
-        "netname": "adm_Nrog UNICO-MNT",
         "country": "RU",
         "org": ""
     },
@@ -1051943,15 +1051772,6 @@
     },
     {
         "inetnum": [
-            "31.148.21.0/24"
-        ],
-        "descr": "",
-        "netname": "VINKU-NET RIPE-DB-MNT",
-        "country": "RU",
-        "org": "ORG-LA793-RIPE"
-    },
-    {
-        "inetnum": [
             "195.46.191.0/24"
         ],
         "descr": "Togliatty FTTB customer ipv4 pool",
@@ -1094399,15 +1094219,6 @@
     },
     {
         "inetnum": [
-            "95.46.4.0/24"
-        ],
-        "descr": "",
-        "netname": "VINKU-NET RIPE-DB-MNT",
-        "country": "RU",
-        "org": "ORG-LA793-RIPE"
-    },
-    {
-        "inetnum": [
             "213.172.0.120/30"
         ],
         "descr": "Gruppa Kompaniy Centurion St.Petersburg JSC PeterStar",
@@ -1104043,15 +1103854,6 @@
         "netname": "NN-RUSAT-GOGO RUSAT-MNT-RIPE",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "185.135.232.0/22"
-        ],
-        "descr": "",
-        "netname": "RU-TLX-20160126 RIPE-NCC-HM-MNT ru-tlx-1-mnt",
-        "country": "RU",
-        "org": "ORG-TL366-RIPE"
     },
     {
         "inetnum": [
@@ -1174949,15 +1174751,6 @@
     },
     {
         "inetnum": [
-            "95.108.248.136/29"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-95-108-248-136 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "213.180.213.80/31"
         ],
         "descr": "Yandex enterprise network",
@@ -1181918,15 +1181711,6 @@
     },
     {
         "inetnum": [
-            "95.108.248.144/28"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-95-108-248-144 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "84.204.203.228/30"
         ],
         "descr": "Bank Sovetskiy Novatorov 8 St.Petersburg JSC PeterStar",
@@ -1183984,18 +1183768,18 @@
             "192.124.174.0/24"
         ],
         "descr": "",
-        "netname": "virtual-dedicated-server RU-PROMSERVICE-MNT",
+        "netname": "virtual-dedicated-server RIPE-NCC-LEGACY-MNT RU-PROMSERVICE-MNT",
         "country": "RU",
-        "org": "ORG-PL190-RIPE"
+        "org": "ORG-PL649-RIPE"
     },
     {
         "inetnum": [
             "192.124.208.0/24"
         ],
         "descr": "",
-        "netname": "virtual-dedicated-server RU-PROMSERVICE-MNT",
+        "netname": "virtual-dedicated-server RIPE-NCC-LEGACY-MNT RU-PROMSERVICE-MNT",
         "country": "RU",
-        "org": "ORG-PL190-RIPE"
+        "org": "ORG-PL649-RIPE"
     },
     {
         "inetnum": [
@@ -1184003,9 +1183787,9 @@
             "192.124.212.0/22"
         ],
         "descr": "",
-        "netname": "colocation RU-PROMSERVICE-MNT",
+        "netname": "colocation RIPE-NCC-LEGACY-MNT RU-PROMSERVICE-MNT",
         "country": "RU",
-        "org": "ORG-PL190-RIPE"
+        "org": "ORG-PL649-RIPE"
     },
     {
         "inetnum": [
@@ -1184013,9 +1183797,9 @@
             "192.124.218.0/23"
         ],
         "descr": "",
-        "netname": "colocation RU-PROMSERVICE-MNT",
+        "netname": "colocation RIPE-NCC-LEGACY-MNT RU-PROMSERVICE-MNT",
         "country": "RU",
-        "org": "ORG-PL190-RIPE"
+        "org": "ORG-PL649-RIPE"
     },
     {
         "inetnum": [
@@ -1205988,15 +1205772,6 @@
     },
     {
         "inetnum": [
-            "31.177.92.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-REGRU-RC RUNIC-MNT REGRU-MNT",
-        "country": "RU",
-        "org": "ORG-nrRL1-RIPE"
-    },
-    {
-        "inetnum": [
             "31.177.93.0/24"
         ],
         "descr": "R01 Hosting",
@@ -1216890,15 +1216665,6 @@
         "netname": "RU-NTK-PROFI RU-NTK-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "193.176.92.0/22"
-        ],
-        "descr": "",
-        "netname": "RU-RUNTIME-20181025 RIPE-NCC-HM-MNT mnt-ru-runtime-1",
-        "country": "RU",
-        "org": "ORG-RL324-RIPE"
     },
     {
         "inetnum": [
@@ -1255698,15 +1255464,6 @@
     },
     {
         "inetnum": [
-            "5.255.193.168/29"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-5-255-193-168 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "5.255.199.128/28"
         ],
         "descr": "Yandex enterprise network",
@@ -1257126,24 +1256883,6 @@
         "netname": "OOO-TORGOVYY-DOM-LAZURIT-LAN PSTAR-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "86.62.16.0/23"
-        ],
-        "descr": "",
-        "netname": "RU-NET-866216 IP-RIPE",
-        "country": "RU",
-        "org": "ORG-RR205-RIPE"
-    },
-    {
-        "inetnum": [
-            "86.62.18.0/23"
-        ],
-        "descr": "",
-        "netname": "RU-NET-866216 IP-RIPE",
-        "country": "RU",
-        "org": "ORG-RR205-RIPE"
     },
     {
         "inetnum": [
@@ -1297023,7 +1296762,7 @@
         "inetnum": [
             "62.231.6.96/28"
         ],
-        "descr": "127006 Russia Moscow Dolgorukovskaya st., 7 Leninskaya Sloboda, 26, KL- 5715763 Crazy-Panda LLC, www.crazypanda.ru",
+        "descr": "127006 Russia Moscow Dolgorukovskaya st., 7 Crazy-Panda LLC, www.crazypanda.ru",
         "netname": "RU-BeeLine-MSK-Crazy-Panda-NET SOVINTEL-MNT",
         "country": "RU",
         "org": ""
@@ -1356166,7 +1355905,7 @@
             "185.141.226.0/24"
         ],
         "descr": "",
-        "netname": "CDNetworksru-net SA2185_02-18 ru-quantil-1-mnt",
+        "netname": "CDNetworksru-net ru-quantil-1-mnt",
         "country": "RU",
         "org": ""
     },
@@ -1356175,7 +1355914,7 @@
             "185.141.224.0/24"
         ],
         "descr": "",
-        "netname": "CDNetworksru-net SA2185_02-18 ru-quantil-1-mnt",
+        "netname": "CDNetworksru-net ru-quantil-1-mnt",
         "country": "RU",
         "org": ""
     },
@@ -1356184,7 +1355923,7 @@
             "185.141.225.0/24"
         ],
         "descr": "",
-        "netname": "CDNetworksru-net SA2185_02-18 ru-quantil-1-mnt",
+        "netname": "CDNetworksru-net ru-quantil-1-mnt",
         "country": "RU",
         "org": ""
     },
@@ -1356193,7 +1355932,7 @@
             "185.141.227.0/24"
         ],
         "descr": "",
-        "netname": "CDNetworksru-net SA2185_02-18 ru-quantil-1-mnt",
+        "netname": "CDNetworksru-net ru-quantil-1-mnt",
         "country": "RU",
         "org": ""
     },
@@ -1380085,8 +1379824,8 @@
         "inetnum": [
             "212.57.123.0/24"
         ],
-        "descr": "",
-        "netname": "RU-RAID-19990913 RAID-MNT RIPE-NCC-HM-MNT",
+        "descr": "JSC \"ER-Telecom Holding\" Moscow branch Moscow, Russia",
+        "netname": "RU-RAID-19990913 RIPE-NCC-HM-MNT RAID-MNT",
         "country": "RU",
         "org": "ORG-RA21-RIPE"
     },
@@ -1405036,15 +1404775,6 @@
     },
     {
         "inetnum": [
-            "212.45.228.0/22"
-        ],
-        "descr": "CPE network",
-        "netname": "NET-TSVRN-CPE-2 MTU-NOC MNT-TSVRN",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "141.101.226.0/24"
         ],
         "descr": "Best Line Ltd.",
@@ -1410097,9 +1409827,9 @@
             "185.203.74.0/24"
         ],
         "descr": "",
-        "netname": "RU-VARITI-20220729 VRT-IP-MNT",
+        "netname": "RU-VARITI-74-24-NET VRT-IP-MNT",
         "country": "RU",
-        "org": "ORG-VL203-RIPE"
+        "org": "ORG-VL371-RIPE"
     },
     {
         "inetnum": [
@@ -1411603,7 +1411333,7 @@
             "185.68.152.0/23"
         ],
         "descr": "",
-        "netname": "Net-traffictransitsolution UMOS2-MNT",
+        "netname": "Net-traffictransitsolution UMOS2-MNT lir-ru-dora-1-MNT",
         "country": "RU",
         "org": "ORG-FSL33-RIPE"
     },
@@ -1411612,7 +1411342,7 @@
             "185.68.154.0/23"
         ],
         "descr": "",
-        "netname": "Net-traffictransitsolution UMOS2-MNT",
+        "netname": "Net-traffictransitsolution UMOS2-MNT lir-ru-dora-1-MNT",
         "country": "RU",
         "org": "ORG-FSL33-RIPE"
     },
@@ -1414126,9 +1413856,9 @@
             "91.210.148.0/22"
         ],
         "descr": "",
-        "netname": "ORG-OA163-RIPE IPADDRESS-RU MNT-FARLINE RIPE-NCC-END-MNT",
+        "netname": "ORG-OA163-RIPE lir-ru-farline-1-MNT lir-ru-farline-1-MNT MNT-FARLINE RIPE-NCC-END-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -1418539,7 +1418269,7 @@
             "91.225.152.0/22"
         ],
         "descr": "",
-        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1418548,7 +1418278,7 @@
             "194.247.16.0/23"
         ],
         "descr": "",
-        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1418557,7 +1418287,7 @@
             "194.165.62.0/24"
         ],
         "descr": "",
-        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1418629,7 +1418359,7 @@
             "91.210.120.0/22"
         ],
         "descr": "",
-        "netname": "KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1422221,15 +1421951,6 @@
     },
     {
         "inetnum": [
-            "90.156.181.248/29"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-181-248 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "93.158.160.6/31"
         ],
         "descr": "Yandex enterprise network",
@@ -1422789,7 +1422510,7 @@
         "descr": "",
         "netname": "GCX-NET MNT-NETART",
         "country": "RU",
-        "org": "ORG-GUL18-RIPE"
+        "org": "ORG-LLCD3-RIPE"
     },
     {
         "inetnum": [
@@ -1426536,15 +1426257,6 @@
     },
     {
         "inetnum": [
-            "91.221.48.0/23"
-        ],
-        "descr": "Yanao,  YANTELECOM",
-        "netname": "YANTELECOM CTLNK-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-Llc9-RIPE"
-    },
-    {
-        "inetnum": [
             "212.45.4.224/30"
         ],
         "descr": "Network for COMCOR-B2B-Clients",
@@ -1427072,15 +1426784,6 @@
         "netname": "DDI_Addresses lir-ru-powernet-1-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "194.165.2.0/23"
-        ],
-        "descr": "",
-        "netname": "RU-NET I-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-LL471-RIPE"
     },
     {
         "inetnum": [
@@ -1431732,15 +1431435,6 @@
     },
     {
         "inetnum": [
-            "45.133.243.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-ZHMURKO-20230320 lir-ru-zhmurko-1-MNT RIPE-NCC-HM-MNT",
-        "country": "RU",
-        "org": "ORG-DZ19-RIPE"
-    },
-    {
-        "inetnum": [
             "185.43.144.0/24"
         ],
         "descr": "",
@@ -1436373,42 +1436067,6 @@
     },
     {
         "inetnum": [
-            "90.156.184.0/28"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-184-0 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.184.16/28"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-184-16 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.185.0/28"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-185-0 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.185.16/28"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-185-16 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "92.255.127.0/27"
         ],
         "descr": "Yandex enterprise network",
@@ -1436703,15 +1436361,6 @@
         "netname": "COMCOR-B2B-Clients AS8732-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "193.33.48.0/24"
-        ],
-        "descr": "Moscow",
-        "netname": "RU-NET I-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-LL471-RIPE"
     },
     {
         "inetnum": [
@@ -1438191,15 +1437840,6 @@
         "netname": "RU-SOVINTEL-EDN-B2B-client-pool-NET AS3216-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "91.220.157.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-NET I-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-LL471-RIPE"
     },
     {
         "inetnum": [
@@ -1443789,15 +1443429,6 @@
     },
     {
         "inetnum": [
-            "46.161.9.0/24"
-        ],
-        "descr": "",
-        "netname": "yug-telecom-network MNT-PINSUPPORT TRSUPPORT-MNT",
-        "country": "RU",
-        "org": "ORG-STL158-RIPE"
-    },
-    {
-        "inetnum": [
             "185.73.212.0/24"
         ],
         "descr": "",
@@ -1447827,9 +1447458,9 @@
             "95.170.98.0/24"
         ],
         "descr": "",
-        "netname": "SIBIT TOMICA-MNT",
+        "netname": "ELENA-HOST TOMICA-MNT",
         "country": "RU",
-        "org": ""
+        "org": "ORG-COHN1-RIPE"
     },
     {
         "inetnum": [
@@ -1450320,24 +1449951,6 @@
     },
     {
         "inetnum": [
-            "195.151.98.56/30"
-        ],
-        "descr": "(22345B) OOO MARS, Ulianovsk",
-        "netname": "OOO-MARS-NET ROSPRINT-NCC",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "195.151.98.60/30"
-        ],
-        "descr": "(22345B) OOO MARS, Samara",
-        "netname": "OOO-MARS-NET ROSPRINT-NCC",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "213.171.52.52/30"
         ],
         "descr": "Network for COMCOR-B2B-Clients",
@@ -1451414,15 +1451027,6 @@
             "195.151.175.64/29"
         ],
         "descr": "(22345B) OOO MARS, Rostov region, Grushevskaya village",
-        "netname": "OOO-MARS-NET ROSPRINT-NCC",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "195.151.185.24/29"
-        ],
-        "descr": "(22345B) OOO MARS, Moscow region, Malye Vyazemy village",
         "netname": "OOO-MARS-NET ROSPRINT-NCC",
         "country": "RU",
         "org": ""
@@ -1456803,15 +1456407,6 @@
     },
     {
         "inetnum": [
-            "91.195.132.0/23"
-        ],
-        "descr": "",
-        "netname": "RU-NET I-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-LL471-RIPE"
-    },
-    {
-        "inetnum": [
             "77.91.64.0/24"
         ],
         "descr": "",
@@ -1458509,7 +1458104,7 @@
             "91.221.52.0/23"
         ],
         "descr": "",
-        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1458518,7 +1458113,7 @@
             "195.114.6.0/23"
         ],
         "descr": "",
-        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT",
+        "netname": "GE-KCT KCT-MNT RIPE-NCC-END-MNT SSHERJ-MNT",
         "country": "RU",
         "org": "ORG-AZ49-RIPE"
     },
@@ -1462208,15 +1461803,6 @@
         "netname": "NN-RUSAT-ORION-EXPRESS RUSAT-MNT-RIPE",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "193.37.36.0/24"
-        ],
-        "descr": "MRIYA-LCC",
-        "netname": "RU-MARIA1-20240115 RIPE-NCC-HM-MNT CRIMEA-MNT",
-        "country": "RU",
-        "org": "ORG-MS808-RIPE"
     },
     {
         "inetnum": [
@@ -1466633,15 +1466219,6 @@
         ],
         "descr": "",
         "netname": "RU-VPSVILLE1-20100315 ru-vpsville1-1-mnt RIPE-NCC-HM-MNT",
-        "country": "RU",
-        "org": "ORG-VL264-RIPE"
-    },
-    {
-        "inetnum": [
-            "178.130.132.0/24"
-        ],
-        "descr": "-----BEGIN TOKEN-----e59f2304babf8eb5198ecf8e8d03cc77dece5a8caa0899581d337e3b8f9a107876e28c9eac7d199db9c9f649c8606b5d3cc247d02cdb0f0a783a59d52b3adce9-----END TOKEN-----",
-        "netname": "vpsville-net ru-vpsville1-1-mnt",
         "country": "RU",
         "org": "ORG-VL264-RIPE"
     },
@@ -1474750,6 +1474327,15 @@
     },
     {
         "inetnum": [
+            "193.124.191.0/24"
+        ],
+        "descr": "PSERVERS Enterprise Network",
+        "netname": "PSERVERS-CLOUD-HOSTING POWER-SRV-MNT",
+        "country": "RU",
+        "org": "ORG-IP78-RIPE"
+    },
+    {
+        "inetnum": [
             "193.3.17.0/24"
         ],
         "descr": "",
@@ -1474896,6 +1474482,15 @@
     {
         "inetnum": [
             "193.124.177.0/24"
+        ],
+        "descr": "PSERVERS Enterprise Network",
+        "netname": "PSERVERS-CLOUD-HOSTING POWER-SRV-MNT",
+        "country": "RU",
+        "org": "ORG-IP78-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.124.178.0/24"
         ],
         "descr": "PSERVERS Enterprise Network",
         "netname": "PSERVERS-CLOUD-HOSTING POWER-SRV-MNT",
@@ -1476330,6 +1475925,15 @@
     },
     {
         "inetnum": [
+            "94.142.141.0/24"
+        ],
+        "descr": "PSERVERS Enterprise Network",
+        "netname": "PSERVERS-CLOUD-HOSTING POWER-SRV-MNT",
+        "country": "RU",
+        "org": "ORG-IP78-RIPE"
+    },
+    {
+        "inetnum": [
             "94.142.142.0/24"
         ],
         "descr": "PSERVERS Enterprise Network",
@@ -1477259,24 +1476863,6 @@
         ],
         "descr": "Yandex enterprise network",
         "netname": "YANDEX-87-250-244-0 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.179.0/24"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-179-0 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.180.0/24"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-180-0 YANDEX-MNT",
         "country": "RU",
         "org": "ORG-YA1-RIPE"
     },
@@ -1482256,15 +1481842,6 @@
         ],
         "descr": "Yandex enterprise network",
         "netname": "YANDEX-37-140-189-192 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "90.156.183.0/24"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-183-0 YANDEX-MNT",
         "country": "RU",
         "org": "ORG-YA1-RIPE"
     },
@@ -1513943,15 +1513520,6 @@
     },
     {
         "inetnum": [
-            "195.133.86.0/24"
-        ],
-        "descr": "",
-        "netname": "Ioote-inc interlir-mnt",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "178.248.233.215/32"
         ],
         "descr": "AO <<Sudohodnaa kompania <<Volzskoe parohodstvo>>, Nizegorodskaa obl, Niznij Novgorod g,",
@@ -1518903,24 +1518471,6 @@
     },
     {
         "inetnum": [
-            "5.255.201.104/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-5-255-201-104 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "5.255.201.222/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-5-255-201-222 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "37.9.101.128/26"
         ],
         "descr": "Yandex enterprise network",
@@ -1522924,15 +1522474,6 @@
     },
     {
         "inetnum": [
-            "93.179.93.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-KRASHKOM-20250128 HTC-MNT",
-        "country": "RU",
-        "org": "ORG-KL384-RIPE"
-    },
-    {
-        "inetnum": [
             "31.177.111.0/24"
         ],
         "descr": "",
@@ -1523995,15 +1523536,6 @@
         ],
         "descr": "LLC Le Monlid Moscow Region, Mytishchi, Ostashkovskoye Highway, 1",
         "netname": "QRATOR-24426 HLL2-MNT HLL3-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "178.248.239.37/32"
-        ],
-        "descr": "LLC Le Monlid Moscow Region, Mytishchi, Ostashkovskoye Highway, 1",
-        "netname": "QRATOR-24506 HLL2-MNT HLL3-MNT",
         "country": "RU",
         "org": ""
     },
@@ -1526295,15 +1525827,6 @@
         ],
         "descr": "Yandex enterprise network",
         "netname": "YANDEX-5-255-201-108 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "5.255.201.110/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-5-255-201-110 YANDEX-MNT",
         "country": "RU",
         "org": "ORG-YA1-RIPE"
     },
@@ -1537107,15 +1536630,6 @@
     },
     {
         "inetnum": [
-            "5.255.201.100/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-5-255-201-100 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "37.9.96.64/28"
         ],
         "descr": "Yandex enterprise network",
@@ -1539127,9 +1538641,9 @@
             "95.215.116.0/22"
         ],
         "descr": "",
-        "netname": "ORG-OA163-RIPE MNT-FARLINE RIPE-NCC-END-MNT",
+        "netname": "ORG-OA163-RIPE lir-ru-farline-1-MNT MNT-FARLINE RIPE-NCC-END-MNT",
         "country": "RU",
-        "org": "ORG-OA163-RIPE"
+        "org": "ORG-CL871-RIPE"
     },
     {
         "inetnum": [
@@ -1555360,15 +1554874,6 @@
     },
     {
         "inetnum": [
-            "90.156.186.0/24"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-90-156-186-0 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "93.158.164.64/28"
         ],
         "descr": "Yandex enterprise network",
@@ -1557939,7 +1557444,7 @@
         "descr": "",
         "netname": "RU-HORIZON IP-RIPE",
         "country": "RU",
-        "org": ""
+        "org": "ORG-LA2140-RIPE"
     },
     {
         "inetnum": [
@@ -1559718,6 +1559223,15 @@
     },
     {
         "inetnum": [
+            "45.13.26.0/24"
+        ],
+        "descr": "",
+        "netname": "RS-JIT-20230307 RIPE-NCC-HM-MNT JIT-MNT",
+        "country": "RU",
+        "org": "ORG-JITS2-RIPE"
+    },
+    {
+        "inetnum": [
             "91.234.48.0/24"
         ],
         "descr": "",
@@ -1559839,15 +1559353,6 @@
         ],
         "descr": "(KR167335) Katren, Krasnoyarsk, Russia",
         "netname": "KATERN-NET TRANSTELECOM-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
-            "212.45.240.0/21"
-        ],
-        "descr": "CPE network",
-        "netname": "NET-TSVRN-CPE-5 MTU-NOC",
         "country": "RU",
         "org": ""
     },
@@ -1578108,6 +1577613,15 @@
     },
     {
         "inetnum": [
+            "2.27.74.0/24"
+        ],
+        "descr": "",
+        "netname": "NAOBOROT-Service interlir-mnt",
+        "country": "RU",
+        "org": "ORG-NL689-RIPE"
+    },
+    {
+        "inetnum": [
             "171.22.133.0/24"
         ],
         "descr": "",
@@ -1581307,6 +1580821,15 @@
     },
     {
         "inetnum": [
+            "77.91.118.0/24"
+        ],
+        "descr": "",
+        "netname": "HK lir-ge-ipteam-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
             "157.22.252.0/24"
         ],
         "descr": "",
@@ -1582050,42 +1581573,6 @@
     },
     {
         "inetnum": [
-            "87.250.231.20/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-87-250-231-20 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "87.250.231.26/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-87-250-231-26 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "87.250.231.30/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-87-250-231-30 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
-            "87.250.231.40/31"
-        ],
-        "descr": "Yandex enterprise network",
-        "netname": "YANDEX-87-250-231-40 YANDEX-MNT",
-        "country": "RU",
-        "org": "ORG-YA1-RIPE"
-    },
-    {
-        "inetnum": [
             "87.250.239.46/31"
         ],
         "descr": "Yandex enterprise network",
@@ -1582797,6 +1582284,15 @@
         "netname": "RU-REGRU-RC RUNIC-MNT REGRU-MNT",
         "country": "RU",
         "org": "ORG-nrRL1-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.77.45.0/24"
+        ],
+        "descr": "",
+        "netname": "NAOBOROT-Service interlir-mnt",
+        "country": "RU",
+        "org": "ORG-NL689-RIPE"
     },
     {
         "inetnum": [
@@ -1590713,16 +1590209,6 @@
     },
     {
         "inetnum": [
-            "176.97.102.0/23",
-            "176.97.104.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-CITYLINK-20110923 RIPE-NCC-HM-MNT CTLNK-MNT",
-        "country": "RU",
-        "org": "ORG-Llc9-RIPE"
-    },
-    {
-        "inetnum": [
             "94.140.238.0/24"
         ],
         "descr": "",
@@ -1596163,15 +1595649,6 @@
     },
     {
         "inetnum": [
-            "195.234.97.0/24"
-        ],
-        "descr": "",
-        "netname": "OLC-195-234-96 RIPE-NCC-END-MNT onlinecity-mnt",
-        "country": "RU",
-        "org": "ORG-OLC1-RIPE"
-    },
-    {
-        "inetnum": [
             "177.28.4.0/24"
         ],
         "descr": "",
@@ -1596295,15 +1595772,6 @@
         "netname": "CURATOR-31486 HLL2-MNT HLL3-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "168.113.244.0/22"
-        ],
-        "descr": "",
-        "netname": "RU-VULPECULA VULPECULA-MNT RIPE-NCC-END-MNT",
-        "country": "RU",
-        "org": "ORG-MVO3-RIPE"
     },
     {
         "inetnum": [
@@ -1596782,15 +1596250,6 @@
         "netname": "ORG-SL1429-RIPE NEWSYS-MNT RIPE-NCC-END-MNT",
         "country": "RU",
         "org": "ORG-SL1429-RIPE"
-    },
-    {
-        "inetnum": [
-            "157.228.96.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-NEVALINKNET lir-ru-nevalinknet-1-MNT RIPE-NCC-LEGACY-MNT",
-        "country": "RU",
-        "org": "ORG-NL486-RIPE"
     },
     {
         "inetnum": [
@@ -1599304,15 +1598763,6 @@
     },
     {
         "inetnum": [
-            "94.183.195.0/24"
-        ],
-        "descr": "",
-        "netname": "Geodema lir-ae-goldip-1-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "185.202.1.0/24",
             "185.202.2.0/24"
         ],
@@ -1599536,15 +1598986,6 @@
         "netname": "Wantly-Cloud interlir-mnt",
         "country": "RU",
         "org": "ORG-WC102-RIPE"
-    },
-    {
-        "inetnum": [
-            "193.187.111.0/24"
-        ],
-        "descr": "",
-        "netname": "IEDS5 LocalNCC-mnt IDEALHOSTING",
-        "country": "RU",
-        "org": "ORG-IEDS5-RIPE"
     },
     {
         "inetnum": [
@@ -1599888,6 +1599329,42 @@
         "netname": "QWARTA-RU QWARTA-MNT",
         "country": "RU",
         "org": ""
+    },
+    {
+        "inetnum": [
+            "80.173.144.0/24"
+        ],
+        "descr": "Astana DSL",
+        "netname": "ASTANA-DSL wst-mnt",
+        "country": "RU",
+        "org": "ORG-WTI4-RIPE"
+    },
+    {
+        "inetnum": [
+            "80.173.145.0/24"
+        ],
+        "descr": "Astana DSL",
+        "netname": "ASTANA-DSL wst-mnt",
+        "country": "RU",
+        "org": "ORG-WTI4-RIPE"
+    },
+    {
+        "inetnum": [
+            "80.173.146.0/24"
+        ],
+        "descr": "Astana DSL",
+        "netname": "ASTANA-DSL wst-mnt",
+        "country": "RU",
+        "org": "ORG-WTI4-RIPE"
+    },
+    {
+        "inetnum": [
+            "80.173.147.0/24"
+        ],
+        "descr": "Astana DSL",
+        "netname": "ASTANA-DSL wst-mnt",
+        "country": "RU",
+        "org": "ORG-WTI4-RIPE"
     },
     {
         "inetnum": [
@@ -1600531,15 +1600008,6 @@
         "netname": "RU-MEGAFONSIB MF-SIB-MNT MEGAFONDV-RIPE-MNT",
         "country": "RU",
         "org": ""
-    },
-    {
-        "inetnum": [
-            "157.228.97.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-NEVALINKNET lir-ru-nevalinknet-1-MNT RIPE-NCC-LEGACY-MNT",
-        "country": "RU",
-        "org": "ORG-NL486-RIPE"
     },
     {
         "inetnum": [
@@ -1609274,15 +1608742,6 @@
     },
     {
         "inetnum": [
-            "157.228.98.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-NEVALINKNET lir-ru-nevalinknet-1-MNT RIPE-NCC-LEGACY-MNT",
-        "country": "RU",
-        "org": "ORG-NL486-RIPE"
-    },
-    {
-        "inetnum": [
             "91.197.132.0/22"
         ],
         "descr": "",
@@ -1611414,15 +1610873,6 @@
     },
     {
         "inetnum": [
-            "179.253.190.0/24"
-        ],
-        "descr": "",
-        "netname": "Geodema-Group-Limited interlir-mnt",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "168.113.162.0/26"
         ],
         "descr": "",
@@ -1611789,15 +1611239,6 @@
         "netname": "IP-Melnikov-Ilya-Pavlovich lir-us-acedatacenter-1-MNT",
         "country": "RU",
         "org": "ORG-IMIP1-RIPE"
-    },
-    {
-        "inetnum": [
-            "147.138.224.0/19"
-        ],
-        "descr": "",
-        "netname": "RU-TECHRUSH-19910409 RIPE-NCC-HM-MNT lir-ru-techrush-1-MNT",
-        "country": "RU",
-        "org": "ORG-AZ78-RIPE"
     },
     {
         "inetnum": [
@@ -1613160,6 +1612601,15 @@
         "netname": "FINE_GROUP_SERVERS IPSMAIN",
         "country": "RU",
         "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "89.125.235.0/24"
+        ],
+        "descr": "",
+        "netname": "NAOBOROT-Service interlir-mnt",
+        "country": "RU",
+        "org": "ORG-NL689-RIPE"
     },
     {
         "inetnum": [
@@ -1616154,15 +1615604,6 @@
     },
     {
         "inetnum": [
-            "31.76.217.0/24"
-        ],
-        "descr": "PGRNET",
-        "netname": "PGRNET lir-us-acedatacenter-1-MNT pgrnet-mnt",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "62.33.239.240/29"
         ],
         "descr": "(5932638) GVC RZD, Voronezh, Russia",
@@ -1616214,25 +1615655,6 @@
         "netname": "RU-CASTLES IP-RIPE",
         "country": "RU",
         "org": "ORG-CL628-RIPE"
-    },
-    {
-        "inetnum": [
-            "157.228.99.0/24"
-        ],
-        "descr": "",
-        "netname": "RU-NEVALINKNET lir-ru-nevalinknet-1-MNT RIPE-NCC-LEGACY-MNT",
-        "country": "RU",
-        "org": "ORG-NL486-RIPE"
-    },
-    {
-        "inetnum": [
-            "157.228.100.0/22",
-            "157.228.104.0/21"
-        ],
-        "descr": "",
-        "netname": "AM-VERNON-20040407 RIPE-NCC-LEGACY-MNT IPSMAIN",
-        "country": "RU",
-        "org": "ORG-VL480-RIPE"
     },
     {
         "inetnum": [
@@ -1616380,15 +1615802,6 @@
     },
     {
         "inetnum": [
-            "62.33.119.0/24"
-        ],
-        "descr": "(CN001494) Tehno-Pro, Moscow, Russia",
-        "netname": "TECHPRO-NET TRANSTELECOM-MNT",
-        "country": "RU",
-        "org": ""
-    },
-    {
-        "inetnum": [
             "80.237.90.136/30"
         ],
         "descr": "(IR167310) Sibcom, Chita, Russia",
@@ -1616409,10 +1615822,10 @@
         "inetnum": [
             "188.130.235.0/24"
         ],
-        "descr": "Izitell Cloud - FZCO",
-        "netname": "Izitell-Cloud MNT-NETART",
+        "descr": "Contel OOO",
+        "netname": "CONTEL-NET MNT-NETART",
         "country": "RU",
-        "org": "ORG-ICF5-RIPE"
+        "org": "ORG-CO60-RIPE"
     },
     {
         "inetnum": [
@@ -1616587,15 +1616000,6 @@
         "netname": "ru-igra-service RAID-MNT",
         "country": "RU",
         "org": "ORG-LA2136-RIPE"
-    },
-    {
-        "inetnum": [
-            "80.237.3.224/29"
-        ],
-        "descr": "(IR167179) DomTelecom, Cheremhovo, Russia",
-        "netname": "DOMTEL-NET TRANSTELECOM-MNT",
-        "country": "RU",
-        "org": ""
     },
     {
         "inetnum": [
@@ -1617480,5 +1616884,1604 @@
         "netname": "NVS4 LocalNCC-mnt",
         "country": "RU",
         "org": "ORG-NVS4-RIPE"
+    },
+    {
+        "inetnum": [
+            "89.125.55.0/24"
+        ],
+        "descr": "",
+        "netname": "DLine-Media-LLC interlir-mnt",
+        "country": "RU",
+        "org": "ORG-DML19-RIPE"
+    },
+    {
+        "inetnum": [
+            "48.103.180.0/24"
+        ],
+        "descr": "",
+        "netname": "DLine-Media-LLC interlir-mnt",
+        "country": "RU",
+        "org": "ORG-DML19-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.176.92.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-MONETADEV-20181025 lir-ru-monetadev-1-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-MLL26-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.122.18.0/24"
+        ],
+        "descr": "",
+        "netname": "SC-BB-20120709 ISP-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-BL654-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.74.244.150/32"
+        ],
+        "descr": "Doka Stom",
+        "netname": "ITERANET_NETs ITERANET-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "201.50.100.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-SPRINTHOST-20261214 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-SL1163-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.135.232.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-SMART-20160126 SMART-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-STC2-RIPE"
+    },
+    {
+        "inetnum": [
+            "84.243.182.0/24"
+        ],
+        "descr": "www.fornex.com, Fornex Hosting S.L.",
+        "netname": "RU-FORNEX MNT-FORNEX",
+        "country": "RU",
+        "org": "ORG-FHS3-RIPE"
+    },
+    {
+        "inetnum": [
+            "46.174.194.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-SYNERGY-20261214 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-SU49-RIPE"
+    },
+    {
+        "inetnum": [
+            "137.44.192.0/20",
+            "137.44.208.0/21"
+        ],
+        "descr": "",
+        "netname": "RU-FIRSTDC RIPE-NCC-LEGACY-MNT FIRSTDC-MNT",
+        "country": "RU",
+        "org": "ORG-PTL30-RIPE"
+    },
+    {
+        "inetnum": [
+            "89.144.18.0/24"
+        ],
+        "descr": "MOS1 // nya.team // secops@nya.team",
+        "netname": "NyaTeam GHOSTNET-MNT",
+        "country": "RU",
+        "org": "ORG-NA1737-RIPE"
+    },
+    {
+        "inetnum": [
+            "201.50.96.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-SPRINTHOST-20261215 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-SL1163-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.133.243.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-FARLINE-20230320 lir-ru-farline-1-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-CL871-RIPE"
+    },
+    {
+        "inetnum": [
+            "168.113.244.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-VULPECULA-19940324 VULPECULA-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-MVO3-RIPE"
+    },
+    {
+        "inetnum": [
+            "93.158.153.126/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-93-158-153-126 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "213.180.213.44/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-213-180-213-44 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "213.180.213.102/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-213-180-213-102 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.8/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-8 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.10/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-10 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.12/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-12 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.14/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-14 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.16/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-16 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.18/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-18 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.20/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-20 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.22/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-22 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.24/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-24 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.26/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-26 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.28/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-28 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.30/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-30 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.32/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-32 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.34/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-34 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.36/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-36 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.38/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-38 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.40/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-40 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.42/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-42 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.44/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-44 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.46/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-46 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.48/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-48 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.50/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-50 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.52/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-52 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.54/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-54 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.56/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-56 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.58/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-58 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.60/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-60 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.62/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-62 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.64/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-64 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.66/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-66 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.68/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-68 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.70/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-70 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.72/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-72 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.74/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-74 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.76/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-76 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.78/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-78 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.80/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-80 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.82/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-82 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.84/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-84 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.86/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-86 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.88/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-88 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.90/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-90 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.92/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-92 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.94/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-94 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.96/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-96 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.98/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-98 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.100/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-100 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.102/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-102 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.104/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-104 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.106/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-106 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.108/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-108 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.110/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-110 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.112/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-112 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.114/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-114 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.116/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-116 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.118/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-118 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.120/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-120 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.122/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-122 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.124/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-124 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.126/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-126 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.128/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-128 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.130/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-130 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.132/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-132 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.134/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-134 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.136/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-136 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.138/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-138 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.140/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-140 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.142/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-142 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.144/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-144 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.146/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-146 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.148/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-148 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.150/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-150 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.152/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-152 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.154/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-154 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.156/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-156 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.132.158/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-132-158 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "93.158.160.80/31"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-93-158-160-80 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.175.100/30"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-175-100 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "37.140.175.104/30"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-37-140-175-104 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "5.45.236.48/28"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-5-45-236-48 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "84.252.176.64/29"
+        ],
+        "descr": "Yandex enterprise network",
+        "netname": "YANDEX-84-252-176-64 YANDEX-MNT",
+        "country": "RU",
+        "org": "ORG-YA1-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.165.2.0/23"
+        ],
+        "descr": "",
+        "netname": "AE-LIR-20081229 I-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-LL471-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.33.48.0/24"
+        ],
+        "descr": "",
+        "netname": "AE-LIR-20070205 I-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-LL471-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.60.244.0/23"
+        ],
+        "descr": "",
+        "netname": "AE-LIR-20111103 I-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-LL471-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.220.157.0/24"
+        ],
+        "descr": "",
+        "netname": "AE-LIR-20101118 I-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-LL471-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.195.132.0/23"
+        ],
+        "descr": "",
+        "netname": "AE-LIR-20070918 I-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-LL471-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.57.137.0/24"
+        ],
+        "descr": "",
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.125.240.0/24"
+        ],
+        "descr": "",
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.125.241.0/24"
+        ],
+        "descr": "",
+        "netname": "FINE_GROUP_SERVERS IPSMAIN",
+        "country": "RU",
+        "org": "ORG-FGSS10-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.115.50.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-RLINE1-20261215 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-RL426-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.8.156.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-RLINE1-20261215 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-RL426-RIPE"
+    },
+    {
+        "inetnum": [
+            "31.47.154.0/27"
+        ],
+        "descr": "",
+        "netname": "RU-RTK-20110322 ROSTELECOM-MNT",
+        "country": "RU",
+        "org": "ORG-JR8-RIPE"
+    },
+    {
+        "inetnum": [
+            "95.191.125.0/27"
+        ],
+        "descr": "OJSC \"Sibirtelecom\"",
+        "netname": "WEBSTREAM ROSTELECOM-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "193.37.36.0/25"
+        ],
+        "descr": "",
+        "netname": "MRIYA-LLC-POOL-01 CRIMEA-MNT lir-ru-sergienko-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "193.37.36.128/25"
+        ],
+        "descr": "",
+        "netname": "MRIYA-LLC-POOL-02 CRIMEA-MNT lir-ru-sergienko-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "62.33.177.0/27"
+        ],
+        "descr": "Omsk, Russia",
+        "netname": "OMSKTECHUGL-NET TRANSTELECOM-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "87.121.223.0/25"
+        ],
+        "descr": "",
+        "netname": "DDM-GROUP-LLC interlir-mnt",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "87.121.223.128/25"
+        ],
+        "descr": "",
+        "netname": "DDM-GROUP-LLC interlir-mnt",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "85.136.196.0/23"
+        ],
+        "descr": "",
+        "netname": "DDM-GROUP-LLC interlir-mnt",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "85.136.198.0/23"
+        ],
+        "descr": "",
+        "netname": "DDM-GROUP-LLC interlir-mnt",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "147.138.224.0/22"
+        ],
+        "descr": "",
+        "netname": "RU-CIREX-19910409 CIREX-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-TL254-RIPE"
+    },
+    {
+        "inetnum": [
+            "147.138.228.0/22",
+            "147.138.232.0/21",
+            "147.138.240.0/20"
+        ],
+        "descr": "",
+        "netname": "RU-TECHRUSH-19910409 RIPE-NCC-HM-MNT lir-ru-techrush-1-MNT",
+        "country": "RU",
+        "org": "ORG-AZ78-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.37.36.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-SERGIENKO-20240115 lir-ru-sergienko-1-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-NS573-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.193.180.0/22",
+            "212.193.184.0/23"
+        ],
+        "descr": "Leningradsky Prospect,72, building 3 125315 Moscow Russia",
+        "netname": "REGRU ROSNIIROS-MNT",
+        "country": "RU",
+        "org": "ORG-nrRL1-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.165.2.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.165.3.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.195.132.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.195.133.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.220.157.0/25"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.220.157.128/25"
+        ],
+        "descr": "",
+        "netname": "RU-HORIZON IP-RIPE",
+        "country": "RU",
+        "org": "ORG-LA2140-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.33.48.0/25"
+        ],
+        "descr": "Moscow",
+        "netname": "RU-ONLINECONNECT IP-RIPE",
+        "country": "RU",
+        "org": "ORG-OCL42-RIPE"
+    },
+    {
+        "inetnum": [
+            "193.33.48.128/25"
+        ],
+        "descr": "Moscow",
+        "netname": "RU-ONLINECONNECT IP-RIPE",
+        "country": "RU",
+        "org": "ORG-OCL42-RIPE"
+    },
+    {
+        "inetnum": [
+            "136.148.86.0/24"
+        ],
+        "descr": "",
+        "netname": "DELTA lir-hk-cgiglobal-1-MNT",
+        "country": "RU",
+        "org": "ORG-DL98-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.11.214.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-FGS IP-RIPE",
+        "country": "RU",
+        "org": "ORG-FGSS8-RIPE"
+    },
+    {
+        "inetnum": [
+            "45.11.215.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-FGS IP-RIPE",
+        "country": "RU",
+        "org": "ORG-FGSS8-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.188.220.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-FGS IP-RIPE",
+        "country": "RU",
+        "org": "ORG-FGSS8-RIPE"
+    },
+    {
+        "inetnum": [
+            "170.168.54.0/24"
+        ],
+        "descr": "ServTech LLC",
+        "netname": "RU-SERVTECH-20261216 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-SL776-RIPE"
+    },
+    {
+        "inetnum": [
+            "195.133.86.0/24"
+        ],
+        "descr": "ASTRA NETWORKS LTD",
+        "netname": "ASTRA-NETWORKS-LTD interlir-mnt",
+        "country": "RU",
+        "org": "ORG-ANL77-RIPE"
+    },
+    {
+        "inetnum": [
+            "209.164.12.0/24"
+        ],
+        "descr": "",
+        "netname": "PSERVERS-CLOUD-HOSTING POWER-SRV-MNT",
+        "country": "RU",
+        "org": "ORG-IP78-RIPE"
+    },
+    {
+        "inetnum": [
+            "157.228.102.0/23",
+            "157.228.104.0/21"
+        ],
+        "descr": "",
+        "netname": "AM-VERNON-20040407 RIPE-NCC-LEGACY-MNT IPSMAIN",
+        "country": "RU",
+        "org": "ORG-VL480-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.97.104.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MSVYAZ-20110923 lir-ru-msvyaz-1-MNT RIPE-NCC-HM-MNT",
+        "country": "RU",
+        "org": "ORG-MSL60-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.97.102.0/23"
+        ],
+        "descr": "",
+        "netname": "RU-CITYLINK-20110923 RIPE-NCC-HM-MNT CTLNK-MNT",
+        "country": "RU",
+        "org": "ORG-Llc9-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.221.48.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MSVYAZ lir-ru-msvyaz-1-MNT RIPE-NCC-END-MNT",
+        "country": "RU",
+        "org": "ORG-MSL60-RIPE"
+    },
+    {
+        "inetnum": [
+            "91.221.49.0/24"
+        ],
+        "descr": "Yanao, YANTELECOM",
+        "netname": "YANTELECOM CTLNK-MNT RIPE-NCC-END-MNT",
+        "country": "RU",
+        "org": "ORG-Llc9-RIPE"
+    },
+    {
+        "inetnum": [
+            "82.200.70.0/24"
+        ],
+        "descr": "JSC \"Zap-SibTranstelecom\" Komsomolqskijj Avenue, 1/4 630004, Novosibirsk",
+        "netname": "ZSTTK-RTL-NET ZSTTK-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "140.225.112.0/21"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "140.225.120.0/21"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "140.225.176.0/21"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "140.225.184.0/21"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "130.78.192.0/20"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "130.78.208.0/21"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "130.78.248.0/22"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "130.78.252.0/22"
+        ],
+        "descr": "VK Cloud Solutions VK Hosting",
+        "netname": "VKCS lir-ru-nextllc-1-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "2.26.78.0/24"
+        ],
+        "descr": "Russia, Moscow",
+        "netname": "xorekcloud-msk XORA-MNT",
+        "country": "RU",
+        "org": "ORG-XORA4-RIPE"
+    },
+    {
+        "inetnum": [
+            "2.26.79.0/24"
+        ],
+        "descr": "Russia, Moscow",
+        "netname": "xorekcloud-msk XORA-MNT",
+        "country": "RU",
+        "org": "ORG-XORA4-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.192.38.0/24"
+        ],
+        "descr": "LLC Digital Dialogue-Nets Dolomanovsky, 130 344018 Rostov-on-Don Russia",
+        "netname": "DIDI ROSNIIROS-MNT",
+        "country": "RU",
+        "org": "ORG-LDD1-RIPE"
+    },
+    {
+        "inetnum": [
+            "185.203.75.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-VARITI-75-24-NET VRT-IP-MNT",
+        "country": "RU",
+        "org": "ORG-VL371-RIPE"
+    },
+    {
+        "inetnum": [
+            "93.179.93.0/24"
+        ],
+        "descr": "",
+        "netname": "FATTAKHOV-NET HTC-MNT",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "174.128.223.0/24"
+        ],
+        "descr": "Hostora.ru Cloud Infrastructure - Novosibirsk",
+        "netname": "HOSTORARU-NET MNT-GOHOST",
+        "country": "RU",
+        "org": "ORG-PFSV1-RIPE"
+    },
+    {
+        "inetnum": [
+            "195.234.97.0/24"
+        ],
+        "descr": "",
+        "netname": "Svyazenergo-NET lir-ru-se116-1-MNT RIPE-NCC-END-MNT",
+        "country": "RU",
+        "org": "ORG-LA1851-RIPE"
+    },
+    {
+        "inetnum": [
+            "191.223.20.0/24"
+        ],
+        "descr": "",
+        "netname": "NVS4 LocalNCC-mnt",
+        "country": "RU",
+        "org": "ORG-NVS4-RIPE"
+    },
+    {
+        "inetnum": [
+            "191.223.21.0/24"
+        ],
+        "descr": "",
+        "netname": "NVS4 LocalNCC-mnt",
+        "country": "RU",
+        "org": "ORG-NVS4-RIPE"
+    },
+    {
+        "inetnum": [
+            "212.45.224.0/22"
+        ],
+        "descr": "Subscribers network",
+        "netname": "NET-TSVRN-CPE-1 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.45.228.0/22"
+        ],
+        "descr": "CPE network",
+        "netname": "NET-TSVRN-CPE-2 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.45.232.0/22"
+        ],
+        "descr": "CPE network",
+        "netname": "NET-TSVRN-CPE-3 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.45.236.0/22"
+        ],
+        "descr": "CPE network",
+        "netname": "NET-TSVRN-CPE-4 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.45.240.0/21"
+        ],
+        "descr": "CPE network",
+        "netname": "NET-TSVRN-CPE-5 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "212.45.248.0/21"
+        ],
+        "descr": "CPE network",
+        "netname": "NET-TSVRN-CPE-6 MTU-NOC",
+        "country": "RU",
+        "org": ""
+    },
+    {
+        "inetnum": [
+            "157.228.96.0/22",
+            "157.228.100.0/23"
+        ],
+        "descr": "",
+        "netname": "RU-NEVALINKNET lir-ru-nevalinknet-1-MNT RIPE-NCC-LEGACY-MNT",
+        "country": "RU",
+        "org": "ORG-NL486-RIPE"
+    },
+    {
+        "inetnum": [
+            "159.200.0.0/18"
+        ],
+        "descr": "",
+        "netname": "RU-IMOB-19930901 RIPE-NCC-LEGACY-MNT MNT-GT",
+        "country": "RU",
+        "org": "ORG-IML10-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.60.244.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MLCLOUD-20261218 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-MCL150-RIPE"
+    },
+    {
+        "inetnum": [
+            "194.60.245.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MLCLOUD-20261218 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-MCL150-RIPE"
+    },
+    {
+        "inetnum": [
+            "170.168.50.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MLCLOUD-20261218 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-MCL150-RIPE"
+    },
+    {
+        "inetnum": [
+            "170.168.55.0/24"
+        ],
+        "descr": "",
+        "netname": "RU-MLCLOUD-20261218 IP-RIPE",
+        "country": "RU",
+        "org": "ORG-MCL150-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.100.144.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-1 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.100.148.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-2 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.100.151.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-3 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.100.155.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-4 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
+    },
+    {
+        "inetnum": [
+            "176.100.157.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-5 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
+    },
+    {
+        "inetnum": [
+            "80.89.15.0/24"
+        ],
+        "descr": "Leased IPv4 subnet",
+        "netname": "GETSAZDE-NET-6 lir-ru-sbezhnev-1-MNT",
+        "country": "RU",
+        "org": "ORG-BG339-RIPE"
     }
 ]
