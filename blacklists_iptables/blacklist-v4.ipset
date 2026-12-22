@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (IPv4 only)
 # Auto-generated from blacklist-v4.txt
-# Last updated: 2026-12-21 13:57:53 UTC
+# Last updated: 2026-12-22 13:18:17 UTC
 #
 # Usage:
 #   1. Load the ipset:
@@ -15,7 +15,7 @@
 #      ipset destroy blacklist-v4
 #
 
-create blacklist-v4 hash:net family inet hashsize 1098 maxelem 2196
+create blacklist-v4 hash:net family inet hashsize 1097 maxelem 2194
 add blacklist-v4 109.120.180.0/22
 add blacklist-v4 109.120.180.0/23
 add blacklist-v4 109.120.182.0/23
@@ -982,7 +982,6 @@ add blacklist-v4 91.231.133.0/24
 add blacklist-v4 91.237.76.0/24
 add blacklist-v4 92.101.253.152/29
 add blacklist-v4 92.101.253.96/29
-add blacklist-v4 92.39.106.168/30
 add blacklist-v4 92.39.106.20/30
 add blacklist-v4 92.39.111.84/30
 add blacklist-v4 92.39.128.0/21
