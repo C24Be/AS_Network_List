@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (IPv6 only)
 # Auto-generated from blacklist-v6.txt
-# Last updated: 2026-12-23 12:57:43 UTC
+# Last updated: 2026-12-24 13:03:36 UTC
 #
 # Usage:
 #   1. Load the ipset:

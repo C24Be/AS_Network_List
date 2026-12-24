@@ -1,6 +1,6 @@
 # IPSet blacklist configuration (IPv4 only)
 # Auto-generated from blacklist-v4.txt
-# Last updated: 2026-12-23 12:57:43 UTC
+# Last updated: 2026-12-24 13:03:36 UTC
 #
 # Usage:
 #   1. Load the ipset:
